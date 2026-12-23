@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "drawbarz",
+  "kind": "instrument",
+  "style": "keys-organ",
+  "family": "Synth",
+  "tags": ["organ", "tonewheel", "drawbar", "rotary", "percussion", "vibrato", "polyphonic", "vintage"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}
